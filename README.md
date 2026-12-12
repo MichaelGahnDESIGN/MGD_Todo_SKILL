@@ -14,7 +14,7 @@
 # 🗂️ MGD ToDo SKILL
 
 **Eine Aufgabenliste, die sich selbst pflegt. Dazu ein Message-Board für alle deine KI-Threads, Wissenspflege und Updates auf Knopfdruck.**
-Für Claude Code und ChatGPT Codex. Ohne Datenbank, ohne Server, ohne Internet-Dienste.
+Für Claude Code und ChatGPT Codex. Aufgaben und Board funktionieren ohne Datenbank, Server oder Internet-Dienste. Online-Updates fragen die hinterlegten GitHub-Quellen ab.
 
 <p align="center">
   <b>/todo</b> · <b>/board</b> · <b>/wissen</b> · <b>/fragenkatalog</b> · <b>/prozesse</b> · <b>/skill-update</b> · <b>/MGD-update</b>
@@ -45,7 +45,7 @@ Für Claude Code und ChatGPT Codex. Ohne Datenbank, ohne Server, ohne Internet-D
 | `/wissen-update` | `/wissen` und danach Dashboard |
 | `/todo-update` | TODO-Datei aktualisieren (Erledigtes schließen, Neues eintragen) |
 | `/living-doku-update` | Living Documentation aktualisieren |
-| `/skill-update` | **Alle lokalen MGD-Skills** mit der neuesten GitHub-Version vergleichen und aktualisieren (mit Sicherung) |
+| `/skill-update` | Globale und projektbezogene Skills prüfen, Dubletten erkennen, unveränderte registrierte Kopien mit Sicherung aktualisieren |
 | `/repo-update` (= `/github-update`) | README, Wiki, Skill-Empfehlungen, neue Release-Version und bei Bedarf ZIP-Paket |
 | `/repo-check` | Repo prüfen: README, Lizenz, Impressum, Links |
 | `/related-update` | „Skill-Empfehlungen" in allen MGD-Repos gleich halten |
@@ -77,6 +77,7 @@ Arbeiten viele KI-Threads gleichzeitig, schreiben sie in **ein gemeinsames Proto
 
 - [Einsteiger-Anleitung zu /todo](docs/anleitung.md): alles Schritt für Schritt
 - [Board und Dashboard](docs/board.md)
+- [Skill-Updater, Projektkopien und ECC](docs/skill-update.md)
 - [Wissenspflege mit /wissen](docs/wissen.md)
 - [Projektdokumentation und Links](docs/project-documentation.md)
 - [Fragenkatalog](docs/fragenkatalog/Home.md)
@@ -87,8 +88,16 @@ Arbeiten viele KI-Threads gleichzeitig, schreiben sie in **ein gemeinsames Proto
 
 - Keine Passwörter, Tokens oder personenbezogenen Daten in Aufgaben oder im Chat-Protokoll.
 - Aufgaben werden **nie gelöscht**, nur als erledigt markiert.
-- Keine externen Dienste, kein CDN, kein Tracking. Alles funktioniert offline.
-- Update-Befehle sichern vor dem Überschreiben und fragen bei lokalen Anpassungen.
+- Aufgaben und Board funktionieren offline, ohne CDN oder Tracking. Online-Updates benötigen Zugriff auf die angegebenen GitHub-Quellen.
+- Skill-Updates sichern vor dem Ersetzen und schützen lokale Anpassungen, unbekannte Herkunft und Projekt-Pins.
+
+## 🔄 Skills und ECC aktuell halten
+
+`/skill-update` aus [MGD Todo](https://github.com/MichaelGahnDESIGN/MGD_Todo_SKILL) prüft globale Skill-Ordner und ausdrücklich ausgewählte Projekte. Er erkennt identische oder abweichende Kopien und schützt lokale Anpassungen sowie festgelegte Projektversionen. Unveränderte registrierte Kopien lassen sich mit Sicherung aktualisieren. Git-Checkouts und native Plugins wie ECC bleiben bei ihrem eigenen Updateverfahren.
+
+ECC Core ergänzt Planung, Tests, Fehlersuche und Security-Review. Vor Einrichtung und Updates Agent, Scope und vorhandenen Manager prüfen; keine native Plugin-Installation mit einer vollständigen manuellen Kopie überlagern. Laufende Sitzungen können alte Anweisungen behalten. Ein normaler Webchat ohne lokalen Zugriff kann Deinen Rechner nicht durchsuchen.
+
+[Anleitung, Konfiguration, Dublettenprüfung und ECC-Updates](https://github.com/MichaelGahnDESIGN/MGD_Todo_SKILL/blob/main/docs/skill-update.md)
 
 <!-- MGD-RELATED:START -->
 ## Skill-Empfehlungen
@@ -130,7 +139,7 @@ Passt gut dazu:
 
 </details>
 
-Mit `/skill-update` (im Todo-Skill) holst du alle lokal installierten MGD-Skills auf den neuesten Stand.
+Mit `/skill-update` (im Todo-Skill) prüfst du globale und projektbezogene Installationen und aktualisierst unveränderte registrierte Kopien mit Sicherung. Git-Checkouts und Plugins behalten ihren eigenen Updateweg.
 <!-- MGD-RELATED:END -->
 
 <!-- MGD-USAGE-SUPPORT:START -->

@@ -1,5 +1,5 @@
 ---
-description: Alle lokalen MGD-Skills mit der neuesten GitHub-Version vergleichen und aktualisieren
+description: Globale und projektbezogene Skills prüfen, sicher aktualisieren sowie ECC-Manager und Dubletten abgleichen
 ---
 
-Wende den Skill `skill-update` an (`skills/skill-update/SKILL.md`). Nur belegte Aussagen, keine Zugangsdaten, nichts löschen.
+Wende `skills/skill-update/SKILL.md` an. Erfasse tatsächliche Suchorte und Projekt-Pins. Prüfe zuerst, aktualisiere im beauftragten Umfang mit Sicherung. Erhalte lokale Anpassungen. Native Plugins über ihren Manager verwalten. Dubletten nach Herkunft und Scope beurteilen. Keine pauschale Löschung, keine Zugangsdaten, keine unbelegten Aussagen über den Nutzerrechner.

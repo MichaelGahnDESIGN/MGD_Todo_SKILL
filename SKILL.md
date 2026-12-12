@@ -115,3 +115,7 @@ auch als `/wissen` für Codex und Claude vorbereitet.
 | `/wissen`, `/wissen-ansehen`, `/todo-doku` | Wissenspflege und Dokumentation | `skills/wissen*/`, `skills/todo-doku/` |
 
 Diese Befehle laufen unabhängig von `/todo`, gehören aber zum selben Werkzeugkasten.
+
+## Skill-Installationen prüfen und aktualisieren
+
+Für `/skill-update`, lokale Skill-Updates, Projektkopien und ECC-/Drittanbieter-Abgleich den Ablauf in [skills/skill-update/SKILL.md](skills/skill-update/SKILL.md) verwenden. Erst tatsächliche Suchorte, Herkunft und Projekt-Pins erfassen. Unveränderte registrierte Kopien mit Sicherung aktualisieren; Git-Checkouts und native Plugins behalten ihren eigenen Manager. Lokale Anpassungen erhalten und Dubletten anhand Quelle und Scope beurteilen.

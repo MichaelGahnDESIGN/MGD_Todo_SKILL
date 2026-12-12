@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill-Updater"
+  short_description: "Globale und Projekt-Skills prüfen und sicher aktualisieren"
+  default_prompt: "Nutze $skill-update für Inventar, sichere Updates und die Prüfung doppelter Skills."

@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Skill-Updater erweitert: globale und explizite Projektordner, vollständiger Dateivergleich, Herkunft/Commit/Prüfsummen, lokale Anpassungen und Pins, Dubletten-/Symlink-Inventar, sichere Kopien-Updates mit Sicherung und Rücksetzung, JSON-/Offline-Modus. Kein gh/rsync und kein erzwungenes Überschreiben unbekannter Kopien.
+- Git-Checkouts und native ECC-/Drittanbieter-Plugins bleiben bei ihrem Manager. Anleitung, Agentenbefehle und 17 automatisierte Tests ergänzt. Dev-Quellpfad und Divi-Alias in der Skill-Familie berichtigt.
+
+
 ## 1.6.1 — 2026-11-24
 
 ### Neu
