@@ -69,3 +69,8 @@ Der nur lesende Suchhelfer benötigt Python 3.9 oder neuer. Fehlt Python,
 prüft der Agent die vorhandenen Dokumentationspfade direkt; es wird nichts
 installiert. Der Skill liegt unter
 [`skills/wissen-ansehen/SKILL.md`](../skills/wissen-ansehen/SKILL.md).
+
+## Begleitbefehle zu /wissen
+
+- [`/idee`](../skills/idee/SKILL.md) sammelt und priorisiert Verbesserungen. Einträge entstehen erst nach Auswahl.
+- [`/sicherheit`](../skills/sicherheit/SKILL.md) prüft Code, Abhängigkeiten und Skills defensiv. Installationen ändern sich erst nach gesonderter Freigabe.

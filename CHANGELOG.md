@@ -1,6 +1,12 @@
 # Changelog
 
-## Unreleased
+## 1.7.0 — 2026-12-15
+
+### Neue Begleitbefehle zu /wissen
+
+- `/idee` priorisiert Projektverbesserungen mit öffentlicher Vergleichsrecherche. Aufgaben, Living Doku und Playbook ändern sich erst nach Auswahl.
+- `/sicherheit` prüft Code, Abhängigkeiten und Skill-Versionen defensiv. Der Claude Security Audit und ein isolierter Playtest werden separat ausgewiesen. Skill-Updates benötigen eine eigene Freigabe für konkrete Ziele.
+- `/wissen` 1.3.0 verlinkt beide Befehle, startet sie aber nicht automatisch. Befehlsdateien für Claude und Codex sind enthalten.
 
 - Skill-Updater erweitert: globale und explizite Projektordner, vollständiger Dateivergleich, Herkunft/Commit/Prüfsummen, lokale Anpassungen und Pins, Dubletten-/Symlink-Inventar, sichere Kopien-Updates mit Sicherung und Rücksetzung, JSON-/Offline-Modus. Kein gh/rsync und kein erzwungenes Überschreiben unbekannter Kopien.
 - Git-Checkouts und native ECC-/Drittanbieter-Plugins bleiben bei ihrem Manager. Anleitung, Agentenbefehle und 17 automatisierte Tests ergänzt. Dev-Quellpfad und Divi-Alias in der Skill-Familie berichtigt.

@@ -6,7 +6,7 @@ description: >-
   Änderungen sowie verständliche README- und Wiki-Updates. Zum bloßen
   Anzeigen vorhandener Dokumentation dient /wissen-ansehen.
 metadata:
-  version: 1.2.0
+  version: 1.3.0
   integration:
     - todo
     - graphify
@@ -28,6 +28,13 @@ zu verändern. Dafür den eigenständigen Begleit-Skill
 vorhandenen HTML-Einstieg und bietet Markdown als Rückfall an. Fehlt eine
 Dokumentation, meldet er dies; er startet weder einen Build noch `/wissen`
 oder eine Veröffentlichung automatisch.
+
+## Projekt prüfen und Ideen sammeln
+
+- [`/idee`](../idee/SKILL.md) recherchiert und priorisiert Verbesserungen. Erst nach Auswahl werden Aufgaben, Living Doku oder ein Playbook geändert.
+- [`/sicherheit`](../sicherheit/SKILL.md) prüft Code, Abhängigkeiten und Skills defensiv. Geprüfte Updates brauchen eine eigene Freigabe für die betroffenen Ziele.
+
+`/wissen` startet keinen der beiden Befehle automatisch.
 
 ## Die drei Orte haben verschiedene Aufgaben
 

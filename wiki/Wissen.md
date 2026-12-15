@@ -13,3 +13,8 @@ Installation und Grenzen stehen in der
 
 Diese Datei ist die versionierte Wiki-Quelle. Eine separate GitHub-Wiki-
 Synchronisation erfolgt nicht automatisch.
+
+## Begleitbefehle zu /wissen
+
+- [`/idee`](../skills/idee/SKILL.md) sammelt und priorisiert Verbesserungen. Einträge entstehen erst nach Auswahl.
+- [`/sicherheit`](../skills/sicherheit/SKILL.md) prüft Code, Abhängigkeiten und Skills defensiv. Installationen ändern sich erst nach gesonderter Freigabe.
